@@ -10,8 +10,8 @@ Her iki işletim sisteminin hazır kurulum paketleri [Sürümler (Releases)](htt
 | --- | --- | --- |
 | **Windows 10 / 11 (`x64`)** | [**Seda-Setup-1.0.7.exe**](https://github.com/sezgintoptas/Seda/releases/download/v1.0.7/Seda-Setup-1.0.7.exe) | Tek tıkla Windows kurulum sihirbazı (ekran kartı / GPU gerektirmez) |
 | **Windows Taşınabilir Paket (`x64`)** | [**Seda-win.zip**](https://github.com/sezgintoptas/Seda/releases/latest/download/Seda-win.zip) | Mevcut Python 3.11+ kurulumları için hafif kurulum paketi (`scripts\kur_win.bat`) |
-| **macOS Apple Silicon (`arm64`)** | [**Seda-macOS-arm64.dmg**](https://github.com/sezgintoptas/Seda/releases/download/macos-v1.1.6/Seda-macOS-arm64.dmg) | Apple Silicon Mac sürümü (`v1.1.6`); ses modeli gömülü, uygulama içi tek tıkla güncelleme destekli |
-| **macOS Taşınabilir Arşiv (`arm64`)** | [**Seda-mac.zip**](https://github.com/sezgintoptas/Seda/releases/download/macos-v1.1.6/Seda-mac.zip) | Doğrudan `Seda.app` uygulama arşivi (`macOS 14.0+`) |
+| **macOS Apple Silicon (`arm64`)** | [**Seda-macOS-arm64.dmg**](https://github.com/sezgintoptas/Seda/releases/download/macos-v1.1.6.1/Seda-macOS-arm64.dmg) | Apple Silicon Mac sürümü (`v1.1.6.1`); ses modeli gömülü, uygulama içi tek tıkla güncelleme destekli |
+| **macOS Taşınabilir Arşiv (`arm64`)** | [**Seda-mac.zip**](https://github.com/sezgintoptas/Seda/releases/download/macos-v1.1.6.1/Seda-mac.zip) | Doğrudan `Seda.app` uygulama arşivi (`macOS 14.0+`) |
 
 > Tüm sürümleri ve değişiklik notlarını tek sayfada görmek için: **[github.com/sezgintoptas/Seda/releases](https://github.com/sezgintoptas/Seda/releases)**
 
